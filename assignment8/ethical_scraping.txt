@@ -1,0 +1,10 @@
+Question 1
+The sections Wikepida excludes are paths beginning with /w/, /api/, and /trap/, and some special pages /wiki/Special. 
+It also restrcits certain discussion pages, deletion related pages,and pages that have copyright issues. 
+
+Question 2
+Yes there are specific rules for certain user agents.
+
+Question 3
+To communicate which parts of their websites crawlers are allowed or shouldn't access.
+This helps prevent unnecessary traffic and keeps websites from getting overwhelmed by too many requests. Following these rules is part of ethical web scraping because it shows respect for the website's guidelines and resources.

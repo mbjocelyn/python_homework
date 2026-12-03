@@ -1,0 +1,2 @@
+One challenge I faced was figuring out how to use XPath to locate the top 10 vulnerabilities on the OWASP website. I had to understand how to identify the correct links and extract both their titles and URLs.
+I fixed this by using an XPath expression that searches for links containing `:2025 - `, which allowed me to collect all 10 vulnerabilities and save them into a CSV file.
